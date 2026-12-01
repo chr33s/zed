@@ -2,8 +2,8 @@
 	{
 		"name": "oxc",
 		"source": "https://github.com/oxc-project/oxc-zed",
-		"commit": "90a32e7cce25705d665511608ca59af8e955b3cc",
-		"checksum": "sha256:00dac2a20ad32a851544a1d0aa6249c4779e32c4b9f52d05f288508f8664a789",
+		"commit": "d8fa124ae98b5485e89f8c3437b69ef8e36a470f",
+		"checksum": "sha256:9484b12643aacb3355cb19d40d3b77da1655dc900d7b4fe63fcfd91d423dd1c6",
 		"version": "0.4.9"
 	},
 	{
